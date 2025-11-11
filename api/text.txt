@@ -1,0 +1,13 @@
+POST /api/courses.php
+Content-Type: application/json
+Authorization: Bearer YOUR_TOKEN
+
+{
+    "title": "دورة جديدة في البرمجة",
+    "description": "وصف الدورة...",
+    "category": "programming",
+    "level": "beginner",
+    "duration": 3,
+    "price": 15000,
+    "instructor_id": 1
+}
